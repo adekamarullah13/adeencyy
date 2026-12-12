@@ -1,0 +1,1097 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TOKOGAME PREMIUM | AQRAY STORE</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+body{
+    background:#0b0f1a;
+    color:white;
+    overflow-x:hidden;
+}
+
+body::-webkit-scrollbar{
+    width:10px;
+}
+body::-webkit-scrollbar-thumb{
+    background:#00ffc8;
+    border-radius:20px;
+}
+
+header{
+    position:sticky;
+    top:0;
+    z-index:999;
+    background:#101827;
+    padding:15px 30px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    border-bottom:2px solid #00ffc8;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:800;
+    color:#00ffc8;
+}
+
+.nav-links{
+    display:flex;
+    gap:20px;
+}
+
+.nav-links a{
+    color:white;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+.nav-links a:hover{
+    color:#00ffc8;
+}
+
+.hero{
+    height:500px;
+    background:linear-gradient(to right,#08121f,#0f2337);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    flex-direction:column;
+    text-align:center;
+    padding:20px;
+}
+
+.hero h1{
+    font-size:60px;
+    color:#00ffc8;
+    margin-bottom:20px;
+}
+
+.hero p{
+    max-width:900px;
+    line-height:1.8;
+    color:#d8d8d8;
+}
+
+.hero button{
+    margin-top:25px;
+    padding:15px 35px;
+    border:none;
+    background:#00ffc8;
+    color:black;
+    font-weight:bold;
+    border-radius:10px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.hero button:hover{
+    transform:scale(1.05);
+}
+
+.search-box{
+    width:90%;
+    max-width:800px;
+    margin:30px auto;
+    display:flex;
+    background:#111827;
+    border-radius:15px;
+    overflow:hidden;
+    border:1px solid #00ffc8;
+}
+
+.search-box input{
+    width:100%;
+    padding:18px;
+    background:none;
+    border:none;
+    color:white;
+    outline:none;
+}
+
+.search-box button{
+    width:150px;
+    border:none;
+    background:#00ffc8;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.section-title{
+    font-size:35px;
+    margin:40px 30px;
+    color:#00ffc8;
+}
+
+.games{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:25px;
+    padding:30px;
+}
+
+.game-card{
+    background:#111827;
+    border-radius:20px;
+    overflow:hidden;
+    transition:0.3s;
+    border:1px solid rgba(255,255,255,0.08);
+}
+
+.game-card:hover{
+    transform:translateY(-8px);
+    border:1px solid #00ffc8;
+    box-shadow:0 0 20px rgba(0,255,200,0.3);
+}
+
+.game-card img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+.game-info{
+    padding:20px;
+}
+
+.game-info h3{
+    margin-bottom:10px;
+}
+
+.game-info p{
+    color:#c7c7c7;
+    font-size:14px;
+}
+
+.game-info button{
+    width:100%;
+    margin-top:15px;
+    padding:12px;
+    border:none;
+    background:#00ffc8;
+    border-radius:10px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.topup-section{
+    padding:40px 30px;
+}
+
+.form-box{
+    background:#111827;
+    padding:30px;
+    border-radius:20px;
+    max-width:800px;
+    margin:auto;
+    border:1px solid #00ffc8;
+}
+
+.form-box input,
+.form-box select{
+    width:100%;
+    padding:15px;
+    margin-top:15px;
+    background:#1f2937;
+    border:none;
+    border-radius:10px;
+    color:white;
+}
+
+.diamond-list{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:15px;
+    margin-top:20px;
+}
+
+.diamond-item{
+    background:#1f2937;
+    padding:15px;
+    border-radius:12px;
+    text-align:center;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.diamond-item:hover{
+    background:#00ffc8;
+    color:black;
+    font-weight:bold;
+}
+
+.payment-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+    gap:15px;
+    margin-top:25px;
+}
+
+.payment-box{
+    background:#1f2937;
+    padding:20px;
+    text-align:center;
+    border-radius:12px;
+    transition:0.3s;
+}
+
+.payment-box:hover{
+    background:#00ffc8;
+    color:black;
+}
+
+.testimoni{
+    padding:50px 30px;
+}
+
+.testi-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.testi-card{
+    background:#111827;
+    padding:25px;
+    border-radius:20px;
+    border:1px solid rgba(255,255,255,0.08);
+}
+
+.stats{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:20px;
+    padding:40px 30px;
+}
+
+.stat-card{
+    background:#111827;
+    padding:35px;
+    text-align:center;
+    border-radius:20px;
+}
+
+.stat-card h1{
+    color:#00ffc8;
+    font-size:50px;
+}
+
+.footer{
+    background:#101827;
+    padding:40px;
+    margin-top:50px;
+}
+
+.footer-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+}
+
+.footer h3{
+    margin-bottom:15px;
+    color:#00ffc8;
+}
+
+.footer a{
+    color:#d1d1d1;
+    text-decoration:none;
+    display:block;
+    margin-bottom:10px;
+}
+
+.whatsapp-btn{
+    position:fixed;
+    bottom:25px;
+    right:25px;
+    width:70px;
+    height:70px;
+    background:#25D366;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    font-size:30px;
+    text-decoration:none;
+    box-shadow:0 0 20px rgba(0,0,0,0.4);
+}
+
+.marquee{
+    background:#00ffc8;
+    color:black;
+    padding:12px;
+    font-weight:bold;
+}
+
+.slider{
+    width:100%;
+    overflow:hidden;
+    margin-top:30px;
+}
+
+.slide-track{
+    display:flex;
+    width:calc(250px * 12);
+    animation:scroll 30s linear infinite;
+}
+
+.slide{
+    width:250px;
+    height:150px;
+    margin-right:15px;
+}
+
+.slide img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    border-radius:15px;
+}
+
+@keyframes scroll{
+    0%{transform:translateX(0);}
+    100%{transform:translateX(calc(-250px * 6));}
+}
+
+@media(max-width:768px){
+    .hero h1{
+        font-size:40px;
+    }
+
+    .nav-links{
+        display:none;
+    }
+}
+
+/* TEAM SECTION */
+
+.team-section{
+background:#111;
+padding:100px 50px;
+}
+
+.team-container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:35px;
+margin-top:50px;
+}
+
+.team-card{
+background:#181818;
+padding:35px;
+border-radius:25px;
+text-align:center;
+border:1px solid rgba(255,255,255,0.08);
+transition:0.4s;
+overflow:hidden;
+position:relative;
+}
+
+.team-card::before{
+content:'';
+position:absolute;
+top:-100%;
+left:-100%;
+width:300px;
+height:300px;
+background:rgba(0,255,153,0.1);
+transform:rotate(45deg);
+transition:0.6s;
+}
+
+.team-card:hover::before{
+top:0;
+left:0;
+}
+
+.team-card:hover{
+transform:translateY(-10px) scale(1.03);
+box-shadow:0 0 35px #00ff99;
+}
+
+.team-card img{
+width:120px;
+height:120px;
+border-radius:50%;
+object-fit:cover;
+border:4px solid #00ff99;
+margin-bottom:20px;
+background:white;
+}
+
+.team-card h3{
+font-family:'Orbitron',sans-serif;
+font-size:24px;
+margin-bottom:10px;
+color:#00ff99;
+}
+
+.team-card p{
+color:#ccc;
+font-size:15px;
+line-height:1.7;
+}
+
+</style>
+</head>
+<body>
+
+<header>
+    <div class="logo">TOKOGAME PREMIUM</div>
+    <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#games">Top Up</a>
+        <a href="#joki">Joki Rank</a>
+        <a href="#testimoni">Testimoni</a>
+        <a href="#contact">Kontak</a>
+    </div>
+</header>
+
+<div class="marquee">
+     PROMO TOP UP TERMURAH • FAST PROCESS • AMAN 100% • ADMIN ONLINE 24 JAM • WHATSAPP : 082260037646 • INSTAGRAM : @adeecy
+</div>
+
+<section class="hero" id="home">
+    <h1>TOKOGAME AQRAY STORE</h1>
+    <p>
+        Website top up game premium dengan desain esports modern, proses otomatis, cepat, aman, dan terpercaya.
+        Tersedia top up diamond, voucher game, membership, joki rank, dan layanan gaming lainnya.
+    </p>
+    <button onclick="scrollToGames()">TOP UP SEKARANG</button>
+
+    <div class="slider">
+        <div class="slide-track">
+            <div class="slide"><img src="https://i.pinimg.com/474x/82/55/03/8255033248d018b6c5f3d460b2deec16.jpg"></div>
+            <div class="slide"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTziZYKiZjIAq-Uhfcwic9qVnx5SxdCSm8WA&s"></div>
+            <div class="slide"><img src="https://upload.wikimedia.org/wikipedia/id/5/57/Pointblanklogo.jpg"></div>
+            <div class="slide"><img src="https://blue.kumparan.com/image/upload/fl_progressive,fl_lossy,c_fill,f_auto,q_auto:best,w_640/v1640585063/knpecbcury1obxhkqkvc.jpg"></div>
+            <div class="slide"><img src="https://icon2.cleanpng.com/20180610/tch/kisspng-ragnarok-online-2-legend-of-the-second-runescape-ragnarok-the-animation-5b1d2501db3147.7275391515286366738978.jpg"></div>
+            <div class="slide"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Grand_Theft_Auto_logo_series.svg/1280px-Grand_Theft_Auto_logo_series.svg.png"></div>
+             <div class="slide"><img src="https://upload.wikimedia.org/wikipedia/en/e/ef/Arena_of_Valor_Logo_2021.png"></div>
+              <div class="slide"><img src="https://icon2.cleanpng.com/lnd/20240416/yul/transparent-palm-trees-tools-on-wooden-table-in-workshop661e678519abf4.55734553.webp"></div>
+               <div class="slide"><img src="https://1000logos.net/wp-content/uploads/2020/08/Steam-Logo.png"></div>
+                <div class="slide"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQK02b5OVnXGHWz1ZN0ruVWDxMUHAbNBv6Tog&s"></div>
+                 <div class="slide"><img src="https://assets.promediateknologi.id/crop/0x0:0x0/1200x0/webp/photo/p3/75/2024/09/09/20240909_192632-138883313.jpg"></div>
+        </div>
+    </div>
+</section>
+
+<div class="search-box">
+    <input type="text" placeholder="Cari game favorihttps://assets.promediateknologi.id/crop/0x0:0x0/1200x0/webp/photo/p3/75/2024/09/09/20240909_192632-138883313.jpgt kamu...">
+    <button>CARI</button>
+</div>
+
+<h2 class="section-title" id="games">TOP UP GAME POPULER</h2>
+
+<section class="games">
+
+<div class="game-card">
+<img src="https://i.pinimg.com/474x/82/55/03/8255033248d018b6c5f3d460b2deec16.jpg">
+<div class="game-info">
+<h3>Mobile Legends</h3>
+<p>Top up diamond ML murah dan cepat.</p>
+<button>Beli Diamond</button>
+</div>
+</div>
+
+<div class="game-card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTziZYKiZjIAq-Uhfcwic9qVnx5SxdCSm8WA&s">
+<div class="game-info">
+<h3>Free Fire</h3>
+<p>Diamond FF instant masuk.</p>
+<button>Beli Diamond</button>
+</div>
+</div>
+
+<div class="game-card">
+<img src="https://blue.kumparan.com/image/upload/fl_progressive,fl_lossy,c_fill,f_auto,q_auto:best,w_640/v1640585063/knpecbcury1obxhkqkvc.jpg">
+<div class="game-info">
+<h3>PUBG Mobile</h3>
+<p>UC PUBG harga termurah.</p>
+<button>Beli UC</button>
+</div>
+</div>
+
+<div class="game-card">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Valorant_logo_-_pink_color_version.svg/3840px-Valorant_logo_-_pink_color_version.svg.png">
+<div class="game-info">
+<h3>Valorant</h3>
+<p>Valorant Point murah aman.</p>
+<button>Beli VP</button>
+</div>
+</div>
+
+<div class="game-card">
+<img src="https://cdn2.steamgriddb.com/logo/804bfd285116c91c935176b2b199894d.png">
+<div class="game-info">
+<h3>Honkai Star Rail</h3>
+<p>Oneiric Shard murah.</p>
+<button>Top Up</button>
+</div>
+</div>
+
+<div class="game-card">
+<img src="https://i.pinimg.com/736x/34/70/86/3470861ea32acb196a5988a5b9f535ec.jpg">
+<div class="game-info">
+<h3>Genshin Impact</h3>
+<p>Genesis Crystal terpercaya.</p>
+<button>Top Up</button>
+</div>
+</div>
+
+<div class="game-card">
+<img src="https://i.pinimg.com/736x/67/9e/dd/679edd924e24b43cfe4caa2e2f53fecc.jpg">
+<div class="game-info">
+<h3>Honor Of Kings</h3>
+<p>Token murah dan cepat.</p>
+<button>Top Up</button>
+</div>
+</div>
+
+<div class="game-card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRXKy_wUzmB1PMn1RFRDOQoLo_V7KVEAXQjA&s">
+<div class="game-info">
+<h3>Blood Strike</h3>
+<p>Gold Blood Strike instant.</p>
+<button>Top Up</button>
+</div>
+</div>
+
+<div class="game-card">
+    <img src="https://upload.wikimedia.org/wikipedia/en/e/ef/Arena_of_Valor_Logo_2021.png">
+
+    <div class="game-info">
+        <h3>Up  Garena Of Valor</h3>
+        <p>Top Garena Of Valor instant.</p>
+
+        <button>Top Up</button>
+    </div>
+</div>
+<div class="game-card">
+    <img src="https://icon2.cleanpng.com/lnd/20240416/yul/transparent-palm-trees-tools-on-wooden-table-in-workshop661e678519abf4.55734553.webp">
+
+    <div class="game-info">
+        <h3>Up  Call Of Duty</h3>
+        <p>Top Call Of Duty instant.</p>
+
+        <button>Top Up</button>
+    </div>
+</div>
+
+<div class="game-card">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREuSSheOlR8yHYxaflykuO6Dd2XHejBYtRkQ&s">
+
+    <div class="game-info">
+        <h3>Up  Clas Of Clans</h3>
+        <p>Top Clas Of Clans instant.</p>
+
+        <button>Top Up</button>
+    </div>
+</div>
+
+
+<div class="game-card">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYnh_LC-GKkkjU2WiW5pCs809Ln_ej560rkg&s">
+
+    <div class="game-info">
+        <h3>Up  Dragon Raja</h3>
+        <p>Top Dragon Raja instant.</p>
+
+        <button>Top Up</button>
+    </div>
+</div>
+
+<div class="game-card">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLHZvYy9pArDwdbW8Oacx6L8L4SrcF46z06A&s">
+
+    <div class="game-info">
+        <h3>Up  Playstasion Netword</h3>
+        <p>Top Playstasion Netword instant.</p>
+
+        <button>Top Up</button>
+    </div>
+</div>
+<div class="game-card">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2v49rbnO_jqIS3ACzQDBJhGNvSDQtmL-4ig&s">
+
+    <div class="game-info">
+        <h3>Up   League of legens</h3>
+        <p>Top League of legens instant.</p>
+
+        <button>Top Up</button>
+    </div>
+</div>
+
+<div class="game-card">
+    <img src="https://www.pngkey.com/png/full/209-2092097_-img-nintendo-eshop-logo-png.png">
+
+    <div class="game-info">
+        <h3>Up Nintendo eshop</h3>
+        <p>Top Up Nintendo eshop instant.</p>
+
+        <button>Top Up</button>
+    </div>
+</div>
+
+<div class="game-card">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgNl7FjXcHPwB1878Pd1JaZwgk_CuM5mclow&s">
+
+    <div class="game-info">
+        <h3>Up  Xbox </h3>
+        <p>Top Up Xbox instant.</p>
+
+         <button><a href="Steam instant.html">Top Up</a></button>
+    </div>
+</div>
+
+<div class="game-card">
+    <img src="https://1000logos.net/wp-content/uploads/2020/08/Steam-Logo.png">
+
+    <div class="game-info">
+        <h3>Up  Steam</h3>
+        <p>Top Up Steam instant.</p>
+
+         <button><a href="Steam instant.html">Top Up</a></button>
+    </div>
+</div>
+
+<div class="game-card">
+    <img src="https://vectorseek.com/wp-content/uploads/2023/08/Tower-Of-Fantasy-Logo-Vector.svg-.png">
+
+    <div class="game-info">
+        <h3>Up  Tower Of Fantasy</h3>
+        <p>Top Up Tower Of Fantasy instant.</p>
+
+        <button><a href="arena-breakout.html">Top Up</a></button>
+    </div>
+</div>
+
+<div class="game-card">
+    <img src="https://play-lh.googleusercontent.com/CED_RfFmarZ82aT0AAJzIw1e7v54ZxjBksdpzDpwiGCa7UQj7IVgFtGoxTBFvXwh4No">
+
+    <div class="game-info">
+        <h3>Up  Garena Undawn</h3>
+        <p>Top Up Garena Undawn instant.</p>
+
+        <button><a href="arena-breakout.html">Top Up</a></button>
+    </div>
+</div>
+
+<div class="game-card">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/The_Sims_Mobile_logo_%282019%29.svg/3840px-The_Sims_Mobile_logo_%282019%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail">
+
+    <div class="game-info">
+        <h3>Up  The Sims Mobile</h3>
+        <p>Top Up The Sims Mobile instant.</p>
+
+        <button><a href="The Sims Mobile.html">Top Up</a></button>
+    </div>
+</div>
+
+<div class="game-card">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQK02b5OVnXGHWz1ZN0ruVWDxMUHAbNBv6Tog&s">
+
+    <div class="game-info">
+        <h3>Up  Clas Royal</h3>
+        <p>Top Up Clas Royal instant.</p>
+
+        <button>Top Up</button>
+    </div>
+</div>
+
+<div class="game-card">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT42Y6wgT7VG2Xbf2MAFQYZdS9fliL_wFIyiw&s">
+
+    <div class="game-info">
+        <h3>Up  Fc Mobile</h3>
+        <p>Top Up Fc Mobile instant.</p>
+
+        <button>Top Up</button>
+    </div>
+</div>
+
+<div class="game-card">
+    <img src="https://sin1.contabostorage.com/b1d79b8bbee7475eab6c15cd3d13cd4d:meppostore/p/1716176676usage_man.webp">
+
+    <div class="game-info">
+        <h3>Up  Sausage Man</h3>
+        <p>Top Up Sausage Man instant.</p>
+
+        <button>Top Up</button>
+    </div>
+</div>
+
+<div class="game-card">
+    <img src="https://cdn.aptoide.com/imgs/c/f/2/cf2471b5e18696e102090fc117f7b421_fgraphic.jpg">
+
+    <div class="game-info">
+        <h3>Up Marvel Super war</h3>
+        <p>Top Up Marvel Super war instant.</p>
+
+        <button>Top Up</button>
+    </div>
+</div>
+
+<div class="game-card">
+    <img src="https://i.pinimg.com/564x/8a/78/24/8a7824632d70c943962357070e89afc5.jpg">
+
+    <div class="game-info">
+        <h3>Life After </h3>
+        <p>Top Up Life After instant.</p>
+
+        <button >Top Up</button>
+    </div>
+</div>
+
+
+<div class="game-card">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS7BfhoKUxAhSPUi7kJ1Y0rlqzxf37x8EfUzw&s">
+
+    <div class="game-info">
+        <h3>Delta Force </h3>
+        <p>Top Up Delta Force instant.</p>
+
+        <button>Top Up</button>
+    </div>
+</div>
+
+<div class="game-card">
+    <img src="https://www.cybersmile.org/wp-content/uploads/2022/09/Cybersmile-x-Asphalt-9-NFT-Fundraising-campaign-announcement.png">
+
+    <div class="game-info">
+        <h3>Aspal 9</h3>
+        <p>Top Up Aspal 9 instant.</p>
+
+        <button>Top Up</button>
+    </div>
+</div>
+
+
+<div class="game-card">
+    <img src="https://cdn2.steamgriddb.com/logo/804bfd285116c91c935176b2b199894d.png">
+
+    <div class="game-info">
+        <h3>Honkai Star Rail</h3>
+        <p>Top Up Honkai Star Rail instant.</p>
+
+        <button>Top Up</button>
+    </div>
+
+</div>
+<div class="game-card">
+    <img src="https://icon2.cleanpng.com/20180424/vpe/avttmwlrg.webp">
+
+    <div class="game-info">
+        <h3>Poin black</h3>
+        <p>Top Up Poin black instant.</p>
+
+        <button>Top Up</button>
+    </div>
+</div>
+
+<div class="game-card">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBMf1zxbV4DsAMF63mYZr172oaabpuUmadQg&s">
+
+    <div class="game-info">
+        <h3>Minecraft</h3>
+        <p>Top Up Minecraft instant.</p>
+
+        <button>Top Up</button>
+    </div>
+</div>
+</section>
+
+<section class="topup-section">
+<h2 class="section-title">FORM TOP UP</h2>
+
+<div class="form-box">
+<input type="text" placeholder="Masukkan ID Game">
+<input type="text" placeholder="Masukkan Server ID">
+
+<select>
+<option>Pilih Game</option>
+<option>Mobile Legends</option>
+<option>Free Fire</option>
+<option>PUBG Mobile</option>
+<option>Valorant</option>
+<option>Genshin Impact</option>
+<option>Honor Of Kings</option>
+<option>Roblox</option>
+<option>GTA</option>
+<option>Call of Duty</option>
+<option>Honkai Star Rail</option>
+<option>Arena of Valor</option>
+<option>Minicraft</option>
+<option>Poin Blakc</option>
+<option>Fc Mobile</option>
+<option>Life After</option>
+<option>Sausage Man</option>
+<option>Marvel Super war</option>
+<option>The Sims Mobile</option>
+<option>Garena Undawn</option>
+<option>Tower Of Fantasy</option>
+<option>Fornite</option>
+<option>eFootball</option>
+<option>Delta Force</option>
+<option>Aspal 9</option>
+</select>
+
+<h3 style="margin-top:25px;">Pilih Paket Diamond</h3>
+
+<div class="diamond-list">
+<div class="diamond-item">86 Diamond - Rp 20.000</div>
+<div class="diamond-item">172 Diamond - Rp 40.000</div>
+<div class="diamond-item">257 Diamond - Rp 60.000</div>
+<div class="diamond-item">344 Diamond - Rp 80.000</div>
+<div class="diamond-item">514 Diamond - Rp 120.000</div>
+<div class="diamond-item">706 Diamond - Rp 160.000</div>
+<div class="diamond-item">878 Diamond - Rp 200.000</div>
+<div class="diamond-item">1412 Diamond - Rp 320.000</div>
+<div class="diamond-item">2195 Diamond - Rp 500.000</div>
+<div class="diamond-item">3688 Diamond - Rp 850.000</div>
+</div>
+
+<h3 style="margin-top:30px;">Metode Pembayaran</h3>
+
+<div class="payment-grid">
+<div class="payment-box">DANA</div>
+<div class="payment-box">OVO</div>
+<div class="payment-box">GOPAY</div>
+<div class="payment-box">QRIS</div>
+<div class="payment-box">BANK BCA</div>
+<div class="payment-box">SHOPEEPAY</div>
+</div>
+
+<button style="margin-top:30px;width:100%;padding:16px;background:#00ffc8;border:none;border-radius:12px;font-size:18px;font-weight:bold;cursor:pointer;">
+BELI SEKARANG
+</button>
+
+</div>  
+</section>
+
+<section class="stats">
+<div class="stat-card">
+<h1>50K+</h1>
+<p>Total Transaksi</p>
+</div>
+
+<div class="stat-card">
+<h1>24/7</h1>
+<p>Customer Support</p>
+</div>
+
+<div class="stat-card">
+<h1>100%</h1>
+<p>Transaksi Aman</p>
+</div>
+
+<div class="stat-card">
+<h1>99%</h1>
+<p>Pelanggan Puas</p>
+</div>
+</section>
+
+<section class="testimoni" id="testimoni">
+<h2 class="section-title">TESTIMONI PELANGGAN</h2>
+
+<div class="testi-grid">
+
+<div class="testi-card">
+<h3>Rizky Gaming</h3>
+<p>
+"Top up paling cepat yang pernah saya pakai, diamond langsung masuk kurang dari 1 menit!"
+</p>
+</div>
+
+<div class="testi-card">
+<h3>Andika MLBB</h3>
+<p>
+"Harga murah dan admin ramah banget, recommended!"
+</p>
+</div>
+
+<div class="testi-card">
+<h3>Fikri FF</h3>
+<p>
+"Desain website keren dan prosesnya otomatis."
+</p>
+</div>
+
+<div class="testi-card">
+<h3>Sultan Gamer</h3>
+<p>
+"Top up aman terpercaya, sudah langganan lama di sini."
+</p>
+</div>
+
+</div>
+</section>
+
+<section class="topup-section" id="joki">
+<h2 class="section-title">JOKI RANK MLBB</h2>
+
+<div class="games">
+
+<div class="game-card">
+<div class="game-info">
+<h3>Warrior - Elite</h3>
+<p>Harga mulai Rp 15.000</p>
+<button>Pesan Sekarang</button>
+</div>
+</div>
+
+<div class="game-card">
+<div class="game-info">
+<h3>Master - Grandmaster</h3>
+<p>Harga mulai Rp 40.000</p>
+<button><a href="master-grandmaster.html">Pesan Sekarang</a></button>
+</div>
+</div>
+
+<div class="game-card">
+<div class="game-info">
+<h3>Epic - Legend</h3>
+<p>Harga mulai Rp 100.000</p>
+<button>Pesan Sekarang</button>
+</div>
+</div>
+
+<div class="game-card">
+<div class="game-info">
+<h3>Mythic - Glory</h3>
+<p>Harga mulai Rp 300.000</p>
+<button>Pesan Sekarang</button>
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- TEAM PEMBUAT WEBSITE -->
+
+<section class="team-section">
+
+<h2 class="section-title">TEAM DEVELOPER</h2>
+
+<div class="team-container">
+
+<div class="team-card">
+<img src="https://i.ibb.co.com/LhhrzkqD/Whats-App-Image-2026-05-19-at-10-07-15.jpg">
+<h3>Ade Kamarullah</h3>
+<p>Founder & Fullstack Developer</p>
+<p style="color: rgb(246, 250, 250); font-weight: bold;">NPM ( 25311001 )</p>
+</div>
+ 
+<div class="team-card">
+<img src="https://i.ibb.co.com/B5BcWqvG/Whats-App-Image-2026-05-18-at-13-31-15.jpg">
+<h3>CHELSY ADEL NATASYAH</h3>
+<p style="color: rgb(246, 250, 250); font-weight: bold;">NPM ( 25461004 )</p>
+</div>
+
+<div class="team-card">
+<img src="https://i.ibb.co.com/gM7NXQXJ/Whats-App-Image-2026-05-16-at-20-20-27.jpg">
+<h3>AULIA SAFITRI</h3>
+<p style="color: rgb(246, 250, 250); font-weight: bold;">NPM ( 25461016 )</p>
+</div>
+
+<div class="team-card">
+<img src="https://i.ibb.co.com/VYYR1m9k/Whats-App-Image-2026-05-18-at-13-39-08.jpg">
+<h3>M IQBAL WIRA SANDHA</h3>
+<p>UI / DESAINER</p>
+<p style="color: rgb(246, 250, 250); font-weight: bold;">NPM ( 25311007 )</p>
+</div>
+
+<div class="team-card">
+<img src="https://i.ibb.co.com/VcFS1SKZ/Whats-App-Image-2026-05-18-at-13-48-15.jpg">
+<h3>RAYHAN MAULANA</h3>
+<p style="color: rgb(246, 250, 250);  font-weight: bold;">NPM ( 2531011 )</p>
+</div>
+
+<div class="team-card">
+<img src="https://i.ibb.co.com/cS6TvGFJ/Whats-App-Image-2026-05-19-at-09-26-40.jpg">
+<h3>AlMAIDAH TUSYAKDIAH</h3>
+<p style="color: rgb(246, 250, 250); font-weight: bold;">NPM ( 25461019 )</p>
+</div>
+</div>
+
+</section>
+
+<footer class="footer" id="contact">
+<div class="footer-grid">
+
+<div>
+<h3>TENTANG TOKOGAME</h3>
+<p>
+TOKOGAME AQRAY adalah website top up game premium terpercaya dengan layanan cepat, murah, dan aman.
+</p>
+</div>
+
+<div>
+<h3>KONTAK</h3>
+<a href="#">WhatsApp : 082260037646</a>
+<a href="#">Instagram : @adeecy</a>
+<a href="#">Email : adeecystore@gmail.com</a>
+</div>
+
+<div>
+<h3>LAYANAN</h3>
+<a href="#">Top Up Game</a>
+<a href="#">Joki Rank</a>
+<a href="#">Voucher Game</a>
+<a href="#">Membership Game</a>
+</div>
+
+</div>
+
+<p style="text-align:center;margin-top:40px;color:#8f8f8f;">
+© 2026 TOKOGAME AQRAY STORE - ALL RIGHTS RESERVED
+</p>
+</footer>
+
+<a href="https://wa.me/6282260037646" class="whatsapp-btn">💬</a>
+
+<script>
+function scrollToGames(){
+    document.getElementById('games').scrollIntoView({behavior:'smooth'});
+}
+
+const diamondItems=document.querySelectorAll('.diamond-item');
+
+diamondItems.forEach(item=>{
+    item.addEventListener('click',()=>{
+        diamondItems.forEach(i=>i.style.border='none');
+        item.style.border='2px solid #00ffc8';
+        alert('Paket dipilih : '+item.innerText);
+    });
+});
+
+const buttons=document.querySelectorAll('button');
+buttons.forEach(btn=>{
+    btn.addEventListener('mouseenter',()=>{
+        btn.style.transform='scale(1.03)';
+    });
+
+    btn.addEventListener('mouseleave',()=>{
+        btn.style.transform='scale(1)';
+    });
+});
+
+setInterval(()=>{
+    console.log('TOKOGAME SYSTEM ACTIVE');
+},3000);
+
+</script>
+</body>
+</html>
